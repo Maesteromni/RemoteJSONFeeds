@@ -1,6 +1,6 @@
 {
   "format": "iitc-portal-closures-feed",
-  "generated": "2026-12-03T06:26:40.051Z",
+  "generated": "2026-12-04T14:25:50.206Z",
   "areas": [
     {
       "id": "nps-alca",
@@ -84,23 +84,23 @@
           },
           "tue": {
             "open": "08:30",
-            "close": "19:30"
+            "close": "18:30"
           },
           "wed": {
             "open": "08:30",
-            "close": "19:30"
+            "close": "18:30"
           },
           "thu": {
             "open": "08:30",
-            "close": "19:30"
+            "close": "18:30"
           },
           "fri": {
             "open": "08:30",
-            "close": "19:30"
+            "close": "18:30"
           },
           "sat": {
             "open": "08:30",
-            "close": "19:30"
+            "close": "18:30"
           }
         },
         "notes": "Access to Alcatraz Island is via commercial ferry service. For ticket reservation and schedule call (415) 981-7625 or go to www.AlcatrazCityCruises.com. The ferry schedule changes seasonally. Alcatraz is closed on Thanksgiving, Christmas and New Years Day. Once on the island you can stay up to the last ferry.\n\nBe aware that tickets sell out quickly and reservations are recommended. Tickets go on sale 90 days in advance."
@@ -1582493,20 +1582493,36 @@
           -124.143492718303
         ],
         [
-          41.7348972822614,
-          -124.144087332055
+          41.7347519336097,
+          -124.143871083311
         ],
         [
-          41.7349028817147,
-          -124.148851847201
+          41.734716458471,
+          -124.14917690618
         ],
         [
-          41.7357726251326,
-          -124.148845032581
+          41.7340641468156,
+          -124.149719036759
         ],
         [
-          41.7357777733686,
-          -124.144284913806
+          41.7341072718003,
+          -124.149813256558
+        ],
+        [
+          41.73479837236,
+          -124.14923888724
+        ],
+        [
+          41.7348000107038,
+          -124.148994713467
+        ],
+        [
+          41.7356232429861,
+          -124.149004559003
+        ],
+        [
+          41.7356557929111,
+          -124.144138087766
         ],
         [
           41.736457412647,
