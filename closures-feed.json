@@ -1,6 +1,6 @@
 {
   "format": "iitc-portal-closures-feed",
-  "generated": "2026-12-16T16:46:33.714Z",
+  "generated": "2026-12-17T12:30:49.707Z",
   "areas": [
     {
       "id": "nps-alca",
@@ -84,23 +84,23 @@
           },
           "tue": {
             "open": "08:30",
-            "close": "18:30"
+            "close": "19:30"
           },
           "wed": {
             "open": "08:30",
-            "close": "18:30"
+            "close": "19:30"
           },
           "thu": {
             "open": "08:30",
-            "close": "18:30"
+            "close": "19:30"
           },
           "fri": {
             "open": "08:30",
-            "close": "18:30"
+            "close": "19:30"
           },
           "sat": {
             "open": "08:30",
-            "close": "18:30"
+            "close": "19:30"
           }
         },
         "notes": "Access to Alcatraz Island is via commercial ferry service. For ticket reservation and schedule call (415) 981-7625 or go to www.AlcatrazCityCruises.com. The ferry schedule changes seasonally. Alcatraz is closed on Thanksgiving, Christmas and New Years Day. Once on the island you can stay up to the last ferry.\n\nBe aware that tickets sell out quickly and reservations are recommended. Tickets go on sale 90 days in advance."
